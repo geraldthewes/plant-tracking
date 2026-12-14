@@ -111,6 +111,10 @@ Test organization:
 - **Clean Architecture**: Separate concerns
 - **Documentation**: Keep updated
 
+### Architecture Decision Records
+
+ADRs live in `knowledge/architecture/decisions/` as `ADR-NNNN-slug.md`. Do not create `docs/adr/`.
+
 ### TODO Annotations
 
 We use a priority-based TODO annotation system throughout the codebase:
